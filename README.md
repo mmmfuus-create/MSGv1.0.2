@@ -4,7 +4,7 @@ Mahjong solitaire in one HTML file.
 
 ## Features
 - Layouts: Pyramid, City, Random; boards from 3×3 to 50×50
-- Custom pair images, tile color themes and shapes
+- Tile color themes and shapes
 - Auto-zoom, seeds up to 10 digits, record saving
 
 ## Files
