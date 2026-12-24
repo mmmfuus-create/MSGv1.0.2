@@ -23,6 +23,7 @@ Mahjong solitaire in one HTML file.
 - `Undo move` / `Ctrl+Z` — undo move
 - `Shuffle` — reshuffle tiles
 - `Random` — new random layout
+- ⚙ Settings — shadows/animations toggles and device info
 
 ## Seeds and records
 - Seed: digits only, maximum 10.
